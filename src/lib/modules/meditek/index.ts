@@ -1,0 +1,13 @@
+export { default as MeditekNav } from './meditek-nav.svelte';
+export { default as MeditekHero } from './meditek-hero.svelte';
+export { default as MeditekFeatures } from './meditek-features.svelte';
+export { default as MeditekAbout } from './meditek-about.svelte';
+export { default as MeditekStats } from './meditek-stats.svelte';
+export { default as MeditekTestimonials } from './meditek-testimonials.svelte';
+export { default as MeditekCases } from './meditek-cases.svelte';
+export { default as MeditekProcess } from './meditek-process.svelte';
+export { default as MeditekProducts } from './meditek-products.svelte';
+export { default as MeditekWhy } from './meditek-why.svelte';
+export { default as MeditekContact } from './meditek-contact.svelte';
+export { default as MeditekBlog } from './meditek-blog.svelte';
+export { default as MeditekFooter } from './meditek-footer.svelte';
