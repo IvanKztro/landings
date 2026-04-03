@@ -1,0 +1,9 @@
+export { default as VeloxNav } from './velox-nav.svelte';
+export { default as VeloxHero } from './velox-hero.svelte';
+export { default as VeloxAbout } from './velox-about.svelte';
+export { default as VeloxServices } from './velox-services.svelte';
+export { default as VeloxProcess } from './velox-process.svelte';
+export { default as VeloxTestimonials } from './velox-testimonials.svelte';
+export { default as VeloxFaq } from './velox-faq.svelte';
+export { default as VeloxCta } from './velox-cta.svelte';
+export { default as VeloxFooter } from './velox-footer.svelte';
