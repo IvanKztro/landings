@@ -1,0 +1,13 @@
+export { default as RestaurantNav } from './restaurant-nav.svelte';
+export { default as RestaurantHero } from './restaurant-hero.svelte';
+export { default as RestaurantStory } from './restaurant-story.svelte';
+export { default as RestaurantFeature } from './restaurant-feature.svelte';
+export { default as RestaurantChef } from './restaurant-chef.svelte';
+export { default as RestaurantIngredients } from './restaurant-ingredients.svelte';
+export { default as RestaurantMenu } from './restaurant-menu.svelte';
+export { default as RestaurantWine } from './restaurant-wine.svelte';
+export { default as RestaurantTestimonials } from './restaurant-testimonials.svelte';
+export { default as RestaurantBlog } from './restaurant-blog.svelte';
+export { default as RestaurantBooking } from './restaurant-booking.svelte';
+export { default as RestaurantGallery } from './restaurant-gallery.svelte';
+export { default as RestaurantFooter } from './restaurant-footer.svelte';
