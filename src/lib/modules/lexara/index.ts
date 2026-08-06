@@ -1,0 +1,11 @@
+export { default as LexaraNav } from './lexara-nav.svelte';
+export { default as LexaraHero } from './lexara-hero.svelte';
+export { default as LexaraAbout } from './lexara-about.svelte';
+export { default as LexaraProcess } from './lexara-process.svelte';
+export { default as LexaraWhy } from './lexara-why.svelte';
+export { default as LexaraPractice } from './lexara-practice.svelte';
+export { default as LexaraTestimonials } from './lexara-testimonials.svelte';
+export { default as LexaraIndustries } from './lexara-industries.svelte';
+export { default as LexaraBlog } from './lexara-blog.svelte';
+export { default as LexaraFaq } from './lexara-faq.svelte';
+export { default as LexaraFooter } from './lexara-footer.svelte';
